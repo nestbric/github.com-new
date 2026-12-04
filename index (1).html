@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Néstor Briceño Estepa · Junior Cloud · AWS re/Start</title>
+<meta name="description" content="Junior Cloud en formación con AWS re/Start. Soporte y operaciones cloud. Español, francés e inglés. Valencia, España.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#F3F5F9; --card:#FFFFFF; --ink:#16203A; --muted:#4B5673;
+  --line:#CBD3E3; --accent:#0B7A6B; --accent-ink:#FFFFFF;
+  --head:"Bricolage Grotesque","Trebuchet MS",system-ui,sans-serif;
+  --body:"Public Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --paper:#0E1424; --card:#161E33; --ink:#E8ECF7; --muted:#A3AECB;
+    --line:#2C3756; --accent:#3FC9B3; --accent-ink:#06201C;
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);font-size:1.0625rem;line-height:1.65}
+a{color:var(--accent)}
+a:focus-visible,.btn:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.wrap{max-width:62rem;margin:0 auto;padding:0 1.5rem}
+h1,h2,h3{font-family:var(--head);line-height:1.15;margin:0}
+h1{font-size:clamp(2.4rem,6vw,4rem);font-weight:700;letter-spacing:-.02em}
+h2{font-size:1.75rem;font-weight:700;margin-bottom:1.5rem}
+h3{font-size:1.15rem;font-weight:700}
+p{margin:0 0 1rem;max-width:42rem}
+section{padding:3.5rem 0;border-top:1px solid var(--line)}
+
+/* Hero */
+header.hero{padding:4rem 0 3.5rem}
+.hero-grid{display:flex;align-items:center;gap:2.5rem}
+.hero-grid .txt{flex:1}
+.avatar{width:11rem;height:11rem;border-radius:50%;object-fit:cover;border:4px solid var(--card);box-shadow:0 0 0 2px var(--line);flex:none}
+.hero .lead{font-size:1.25rem;color:var(--muted);margin:1.25rem 0 2rem;max-width:36rem}
+.actions{display:flex;flex-wrap:wrap;gap:.75rem}
+.btn{display:inline-block;padding:.7rem 1.25rem;border-radius:.5rem;font-weight:600;text-decoration:none;border:2px solid var(--accent)}
+.btn.primary{background:var(--accent);color:var(--accent-ink)}
+.btn.ghost{color:var(--accent);background:transparent}
+
+/* Trayectoria */
+.path{list-style:none;margin:0;padding:0;display:grid;gap:1.5rem;grid-template-columns:repeat(4,1fr);position:relative}
+.path::before{content:"";position:absolute;left:0;right:0;top:.55rem;height:2px;background:var(--line)}
+.path li{position:relative;padding-top:2rem}
+.path li::before{content:"";position:absolute;top:0;left:0;width:1.1rem;height:1.1rem;border-radius:50%;background:var(--paper);border:3px solid var(--accent)}
+.path li.next::before{background:var(--accent)}
+.path p{font-size:.97rem;color:var(--muted);margin:.35rem 0 0}
+.when{font-size:.9rem;color:var(--accent);font-weight:600}
+
+/* Proyectos y formación */
+.grid{display:grid;gap:1.25rem;grid-template-columns:repeat(auto-fit,minmax(16rem,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:.75rem;padding:1.5rem}
+.card p{color:var(--muted);font-size:.98rem}
+.tag{display:inline-block;font-size:.85rem;font-weight:600;padding:.15rem .6rem;border:1px solid var(--line);border-radius:2rem;color:var(--muted);margin-bottom:.75rem}
+ul.plain{margin:0;padding-left:1.2rem}
+ul.plain li{margin-bottom:.4rem}
+
+footer{padding:2.5rem 0 3.5rem;border-top:1px solid var(--line);color:var(--muted);font-size:.95rem}
+
+@media (max-width:760px){
+  header.hero{padding:2.5rem 0 2.5rem}
+  .hero-grid{flex-direction:column-reverse;align-items:flex-start;gap:1.5rem}
+  .avatar{width:8rem;height:8rem}
+  .path{grid-template-columns:1fr;gap:1.75rem;padding-left:2rem}
+  .path::before{left:.5rem;right:auto;top:0;bottom:0;width:2px;height:auto}
+  .path li{padding-top:0}
+  .path li::before{left:-2rem;top:.3rem}
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="hero-grid">
+    <div class="txt">
+    <h1>Néstor Briceño Estepa</h1>
+    <p class="lead">Junior Cloud en formación con AWS re/Start. Busco mi primer puesto en soporte y operaciones cloud: diagnostico con método, documento bien y explico lo técnico en español, francés e inglés.</p>
+    <div class="actions">
+      <a class="btn primary" href="#proyectos">Ver proyectos</a>
+      <a class="btn ghost" href="https://www.linkedin.com/in/nestbric/">LinkedIn</a>
+      <a class="btn ghost" href="https://github.com/nestbric">GitHub</a>
+    </div>
+    </div>
+    <img class="avatar" src="foto_perfil.jpg" alt="Retrato de Néstor Briceño Estepa" width="176" height="176">
+    </div>
+  </div>
+  </header>
+
+<main>
+<section id="sobre-mi">
+  <div class="wrap">
+    <h2>Sobre mí</h2>
+    <p>Estoy en AWS re/Start, un programa intensivo de formación en cloud, y busco mi primer puesto en soporte, operaciones o ingeniería cloud junior.</p>
+    <p>Mi punto de partida es poco habitual: un máster en Humanidades Digitales (Université Paris 8) centrado en el análisis de usos y el diseño de proyectos digitales, y 16 años de trabajo en educación en entorno bilingüe. En un equipo cloud eso se traduce en lo siguiente:</p>
+    <ul class="plain">
+      <li><strong>Resolución de problemas con método:</strong> entender qué pasa, aislar la causa y comprobar la solución.</li>
+      <li><strong>Documentación técnica clara:</strong> guías y pasos que otra persona puede seguir y repetir.</li>
+      <li><strong>Comunicación con usuarios y equipos</strong> en español, francés e inglés.</li>
+      <li><strong>Git y GitHub:</strong> proyectos versionados y publicados con GitHub Pages.</li>
+    </ul>
+  </div>
+</section>
+
+<section id="trayectoria">
+  <div class="wrap">
+    <h2>Trayectoria</h2>
+    <ol class="path">
+      <li>
+        <h3>Máster en Humanidades Digitales</h3>
+        <p class="when">Université Paris 8 · 2023–2024</p>
+        <p>Análisis y diseño de entornos humanos y digitales. Mención Muy Bien.</p>
+      </li>
+      <li>
+        <h3>Investigación doctoral</h3>
+        <p class="when">En curso · Universidad de Valencia</p>
+        <p>Creación de problemas a partir de narrativas, con la morfología del cuento de Propp como marco.</p>
+      </li>
+      <li>
+        <h3>AWS re/Start</h3>
+        <p class="when">En curso · Fundación Altius</p>
+        <p>Formación en cloud: servicios de AWS, Linux, redes y seguridad.</p>
+      </li>
+      <li class="next">
+        <h3>Siguiente paso</h3>
+        <p>Primer puesto en soporte u operaciones cloud.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section id="proyectos">
+  <div class="wrap">
+    <h2>Proyectos</h2>
+    <div class="grid">
+      <article class="card">
+        <span class="tag">Web · GitHub Pages</span>
+        <h3>GeoYoga</h3>
+        <p>Sitio web publicado con GitHub Pages: diseño, contenidos y puesta en línea.</p>
+        <a href="https://nestbric.github.io/geoyoga">Ver sitio</a>
+      </article>
+      <article class="card">
+        <span class="tag">Web · GitHub Pages</span>
+        <h3>Este portfolio</h3>
+        <p>Página personal estática, alojada en GitHub y sin dependencias.</p>
+        <a href="https://github.com/nestbric/nestbric.github.io">Ver código</a>
+      </article>
+      <article class="card">
+        <span class="tag">AWS · próximamente</span>
+        <h3>Proyecto en AWS</h3>
+        <p>Arquitectura documentada de principio a fin, con diagrama, servicios usados y pasos para replicarla.</p>
+        <!-- Cuando lo tengas, cambia el texto de arriba y añade: <a href="URL-DEL-REPO">Ver repositorio</a> -->
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="formacion">
+  <div class="wrap">
+    <h2>Formación y certificaciones</h2>
+    <div class="grid">
+      <article class="card">
+        <h3>AWS re/Start</h3>
+        <p>En curso, con la Fundación Altius.</p>
+      </article>
+      <article class="card">
+        <h3>Máster en Humanidades Digitales</h3>
+        <p class="when">Université Paris 8 · 2023–2024 · 120 ECTS · Mención Muy Bien</p>
+        <p>Recorrido Análisis y Diseño de Entornos Humanos y Digitales: análisis de usos y tendencias digitales, diseño centrado en las personas y accesible, publicación web y defensa de proyectos.</p>
+      </article>
+      <article class="card">
+        <h3>Competencias técnicas</h3>
+        <ul class="plain">
+          <li>Git y GitHub</li>
+          <li>Microsoft Office</li>
+          <li>AWS re/Start: servicios de AWS en formación <!-- añade aquí los servicios, Linux, redes, etc. que ya hayas practicado --></li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="contacto">
+  <div class="wrap">
+    <h2>Contacto</h2>
+    <p>Disponible para puestos junior de soporte y operaciones cloud a partir de febrero.</p>
+    <div class="actions">
+      <a class="btn primary" href="mailto:nestbric@gmail.com">nestbric@gmail.com</a>
+      <a class="btn ghost" href="https://www.linkedin.com/in/nestbric/">LinkedIn</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">Néstor Briceño Estepa · Valencia, España</div>
+</footer>
+
+</body>
+</html>
