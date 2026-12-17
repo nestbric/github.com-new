@@ -59,6 +59,7 @@ header.hero{padding:4rem 0 3.5rem}
 .card{background:var(--card);border:1px solid var(--line);border-radius:.75rem;padding:1.5rem}
 .card p{color:var(--muted);font-size:.98rem}
 .tag{display:inline-block;font-size:.85rem;font-weight:600;padding:.15rem .6rem;border:1px solid var(--line);border-radius:2rem;color:var(--muted);margin-bottom:.75rem}
+.shot{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:.5rem;margin-bottom:1rem}
 ul.plain{margin:0;padding-left:1.2rem}
 ul.plain li{margin-bottom:.4rem}
 
@@ -154,10 +155,11 @@ footer{padding:2.5rem 0 3.5rem;border-top:1px solid var(--line);color:var(--mute
         <a href="https://github.com/nestbric/github.com-new">Ver código</a>
       </article>
       <article class="card">
-        <span class="tag">AWS · próximamente</span>
-        <h3>Proyecto en AWS</h3>
-        <p>Arquitectura documentada de principio a fin, con diagrama, servicios usados y pasos para replicarla.</p>
-        <!-- Cuando lo tengas, cambia el texto de arriba y añade: <a href="URL-DEL-REPO">Ver repositorio</a> -->
+        <img class="shot" src="aws-vpc.png" alt="Mapa de recursos de la VPC: cuatro subredes, dos tablas de rutas, Internet Gateway y NAT Gateway" width="1203" height="285" loading="lazy">
+        <span class="tag">AWS · laboratorio guiado</span>
+        <h3>VPC con servidor web en EC2</h3>
+        <p>Red con subredes públicas y privadas, NAT Gateway, grupo de seguridad y un servidor web en EC2. Documentado con diagrama, pasos y capturas.</p>
+        <a href="https://nestbric.github.io/aws-vpc-servidor-web/">Ver ejemplo</a> · <a href="https://github.com/nestbric/aws-vpc-servidor-web">Ver repositorio</a>
       </article>
     </div>
   </div>
